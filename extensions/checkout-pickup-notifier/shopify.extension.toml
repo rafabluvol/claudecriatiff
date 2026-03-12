@@ -1,0 +1,32 @@
+api_version = "2024-10"
+
+[[extensions]]
+type = "ui_extension"
+name = "Checkout Pickup Notifier"
+handle = "checkout-pickup-notifier"
+
+[[extensions.targeting]]
+module = "./src/index.jsx"
+target = "purchase.checkout.delivery-address.render-before"
+
+[extensions.capabilities]
+network_access = true
+
+[extensions.settings]
+  [[extensions.settings.fields]]
+  key = "app_url"
+  type = "single_line_text_field"
+  name = "App Backend URL"
+  description = "URL base do backend do app (sem barra no final)"
+
+  [[extensions.settings.fields]]
+  key = "extension_secret"
+  type = "single_line_text_field"
+  name = "Extension Secret"
+  description = "Chave secreta compartilhada com o backend (CHECKOUT_EXTENSION_SECRET)"
+
+  [[extensions.settings.fields]]
+  key = "excluded_tags"
+  type = "single_line_text_field"
+  name = "Tags de Exclusão"
+  description = "Tags separadas por vírgula que indicam itens não disponíveis para retirada (ex: sem-retirada,only-delivery)"

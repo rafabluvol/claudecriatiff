@@ -1,0 +1,12 @@
+{
+  "name": "checkout-pickup-notifier",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "shopify app build --extension-only"
+  },
+  "dependencies": {
+    "@shopify/checkout-ui-extensions": "^0.37.0",
+    "@shopify/checkout-ui-extensions-react": "^0.37.0"
+  }
+}
