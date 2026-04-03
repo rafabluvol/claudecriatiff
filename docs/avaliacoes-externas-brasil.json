@@ -1,0 +1,314 @@
+{
+  "titulo": "Mapeamento de Avaliações Externas Brasileiras - Língua Portuguesa e Leitura",
+  "versao": "1.0",
+  "descricao": "Guia completo de avaliações federais, estaduais e municipais para alinhamento do sistema de histórias IA",
+  "relevancia_comercial": "Este mapeamento é fundamental para demonstrar a organismos públicos que o sistema está alinhado com as métricas oficiais de avaliação",
+
+  "avaliacoes_federais": [
+    {
+      "id": "saeb",
+      "nome": "SAEB - Sistema de Avaliação da Educação Básica",
+      "orgao": "INEP/MEC",
+      "periodicidade": "Bianual (anos ímpares)",
+      "series_avaliadas": ["5º Ano EF", "9º Ano EF", "3ª Série EM"],
+      "componentes": ["Língua Portuguesa", "Matemática"],
+      "formato": "50 questões de múltipla escolha",
+      "escala": "0 a 500 pontos",
+      "ano_criacao": 1990,
+      "importancia": "Referência nacional de qualidade da educação",
+      "uso_no_sistema": {
+        "descritores_para_questoes": true,
+        "alinhamento_historias": true,
+        "escala_proficiencia": true,
+        "relatorios_comparativos": true
+      },
+      "site_oficial": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb",
+      "tipos_questao": [
+        "Localização de informação explícita",
+        "Inferência de informação implícita",
+        "Identificação de tema",
+        "Relação causa-efeito",
+        "Figuras de linguagem",
+        "Variação linguística",
+        "Coesão e coerência"
+      ],
+      "metrica_meta_governo": {
+        "indicador": "IDEB",
+        "meta_2025_anos_iniciais": 6.0,
+        "meta_2025_anos_finais": 5.5,
+        "situacao_atual_media_nacional_2021": {
+          "anos_iniciais": 5.9,
+          "anos_finais": 4.7
+        }
+      }
+    },
+    {
+      "id": "prova_brasil",
+      "nome": "Prova Brasil (ANRESC - Avaliação Nacional do Rendimento Escolar)",
+      "orgao": "INEP/MEC",
+      "periodicidade": "Bianual",
+      "series_avaliadas": ["5º Ano EF", "9º Ano EF"],
+      "formato": "Universal (todas as escolas públicas com mínimo de 20 alunos)",
+      "caracteristica": "Gera dados por escola, permitindo comparação detalhada",
+      "uso_no_sistema": {
+        "benchmark_escola": true,
+        "identificar_escolas_vulneraveis": true,
+        "meta_melhoria": true
+      }
+    },
+    {
+      "id": "ana",
+      "nome": "ANA - Avaliação Nacional de Alfabetização",
+      "orgao": "INEP/MEC",
+      "periodicidade": "Anual (suspensa em 2020, retomada como Avaliação de Alfabetização)",
+      "series_avaliadas": ["2º Ano EF", "3º Ano EF"],
+      "foco": "Avaliação da alfabetização e letramento inicial",
+      "habilidades_avaliadas": [
+        "Leitura de palavras",
+        "Leitura de frases",
+        "Compreensão de textos",
+        "Escrita de palavras"
+      ],
+      "niveis_leitura": [
+        {
+          "nivel": 1,
+          "descricao": "Não realiza leitura de palavras e textos simples"
+        },
+        {
+          "nivel": 2,
+          "descricao": "Lê palavras com estrutura silábica canônica"
+        },
+        {
+          "nivel": 3,
+          "descricao": "Lê textos simples e responde a questões sobre informações explícitas"
+        },
+        {
+          "nivel": 4,
+          "descricao": "Lê textos com vocabulário mais complexo e faz inferências"
+        }
+      ],
+      "uso_no_sistema": {
+        "alinhamento_anos_iniciais": true,
+        "identificar_nivel_entrada": true,
+        "historias_niveladas": true
+      }
+    },
+    {
+      "id": "enem",
+      "nome": "ENEM - Exame Nacional do Ensino Médio",
+      "orgao": "INEP/MEC",
+      "periodicidade": "Anual",
+      "series_avaliadas": ["Conclusão do Ensino Médio"],
+      "formato": "180 questões em 4 áreas + Redação",
+      "area_lp": "Linguagens, Códigos e suas Tecnologias (45 questões)",
+      "competencias_lp": [
+        "Dominar a norma culta da língua portuguesa",
+        "Compreender e usar as linguagens como atividade humana",
+        "Analisar, interpretar e aplicar textos e recursos expressivos",
+        "Compreender a realidade a partir de diversos textos"
+      ],
+      "uso_no_sistema": {
+        "preparacao_ensino_medio": true,
+        "questoes_modelo_enem": true
+      }
+    },
+    {
+      "id": "ideb",
+      "nome": "IDEB - Índice de Desenvolvimento da Educação Básica",
+      "orgao": "INEP/MEC",
+      "descricao": "Indicador que combina proficiência (SAEB) com fluxo escolar (aprovação)",
+      "formula": "IDEB = Proficiência SAEB × Taxa de Aprovação",
+      "escala": "0 a 10",
+      "importancia_politica": "Principal indicador usado pelo governo federal e estados para medir qualidade educacional",
+      "uso_no_sistema": {
+        "meta_principal_venda_b2g": true,
+        "demonstrar_impacto": true,
+        "relatorio_executivo": true
+      }
+    },
+    {
+      "id": "pisa",
+      "nome": "PISA - Programme for International Student Assessment",
+      "orgao": "OCDE",
+      "periodicidade": "Trienal",
+      "idade_avaliada": "15 anos",
+      "framework_leitura": {
+        "processos": [
+          "Localizar e recuperar informação",
+          "Integrar e interpretar",
+          "Refletir e avaliar"
+        ],
+        "tipos_texto": ["Continuo", "Descontinuo", "Misto", "Multiplo"],
+        "situacoes": ["Pessoal", "Publica", "Educacional", "Profissional"]
+      },
+      "niveis_proficiencia": [
+        {
+          "nivel": "1b",
+          "pontuacao": "Abaixo de 262",
+          "descricao": "Localiza único item de informação explícita em textos curtos"
+        },
+        {
+          "nivel": "1a",
+          "pontuacao": "262-334",
+          "descricao": "Localiza informação explícita com pouca competição"
+        },
+        {
+          "nivel": 2,
+          "pontuacao": "334-407",
+          "descricao": "Identifica ideia principal e faz conexões simples entre texto e conhecimento cotidiano"
+        },
+        {
+          "nivel": 3,
+          "pontuacao": "407-480",
+          "descricao": "Integra partes de texto para identificar ideia principal; interpreta nuances"
+        },
+        {
+          "nivel": 4,
+          "pontuacao": "480-553",
+          "descricao": "Localiza e organiza informações embutidas; avalia criticamente o texto"
+        },
+        {
+          "nivel": 5,
+          "pontuacao": "553-626",
+          "descricao": "Avalia criticamente e elabora hipóteses; manejo de conceitos contrários à expectativa"
+        },
+        {
+          "nivel": 6,
+          "pontuacao": "Acima de 626",
+          "descricao": "Leitura crítica refinada; inferência precisa de informações implícitas complexas"
+        }
+      ],
+      "posicao_brasil_2022": {
+        "pontuacao_media": 410,
+        "posicao_global": "54º de 81 países",
+        "percentual_nivel1_ou_abaixo": "50%",
+        "nota": "Metade dos estudantes brasileiros não atingem o nível básico de leitura"
+      },
+      "uso_no_sistema": {
+        "argumento_venda_internacional": true,
+        "framework_competencias_leitura": true,
+        "benchmarking_global": true
+      }
+    }
+  ],
+
+  "avaliacoes_estaduais": [
+    {
+      "id": "saresp",
+      "nome": "SARESP - Sistema de Avaliação do Rendimento Escolar do Estado de São Paulo",
+      "estado": "São Paulo",
+      "orgao": "SEEDUC-SP / Vunesp",
+      "periodicidade": "Anual",
+      "series_avaliadas": ["3º", "5º", "7º", "9º Ano EF", "3ª Série EM"],
+      "escala_lp": "0 a 500 pontos",
+      "niveis_desempenho": [
+        {"nivel": "Abaixo do Básico", "faixa_5ano": "Abaixo de 150"},
+        {"nivel": "Básico", "faixa_5ano": "150-200"},
+        {"nivel": "Adequado", "faixa_5ano": "200-250"},
+        {"nivel": "Avançado", "faixa_5ano": "Acima de 250"}
+      ],
+      "importancia": "Estado com maior número de alunos do Brasil - alta relevância para venda B2G",
+      "uso_no_sistema": {
+        "alinhamento_conteudo_sp": true,
+        "meta_secretaria_sp": true,
+        "maior_mercado_potencial": true
+      }
+    },
+    {
+      "id": "simave",
+      "nome": "SIMAVE - Sistema Mineiro de Avaliação e Equidade da Educação Pública",
+      "estado": "Minas Gerais",
+      "orgao": "SEE-MG / CAED-UFJF",
+      "periodicidade": "Anual",
+      "series_avaliadas": ["2º", "5º", "9º Ano EF", "3ª Série EM"],
+      "componentes": {
+        "proalfa": "Avaliação de alfabetização (2º ano)",
+        "proeb": "Avaliação 5º e 9º ano",
+        "paae": "Avaliação diagnóstica ao longo do ano"
+      },
+      "uso_no_sistema": {
+        "proalfa_anos_iniciais": true,
+        "avaliacao_diagnostica_continua": true
+      }
+    },
+    {
+      "id": "spaece",
+      "nome": "SPAECE - Sistema Permanente de Avaliação da Educação Básica do Ceará",
+      "estado": "Ceará",
+      "orgao": "SEDUC-CE / CAED-UFJF",
+      "periodicidade": "Anual",
+      "series_avaliadas": ["2º", "5º", "9º Ano EF", "3ª Série EM"],
+      "destaque": "Ceará é referência nacional em melhoria educacional - estado que mais avançou no IDEB",
+      "uso_no_sistema": {
+        "modelo_sucesso": true,
+        "argumento_para_outros_estados": true
+      }
+    },
+    {
+      "id": "seedf",
+      "nome": "Avaliação Institucional e de Aprendizagem - DF",
+      "estado": "Distrito Federal",
+      "orgao": "SEEDF",
+      "periodicidade": "Anual",
+      "series_avaliadas": ["5º e 9º Ano EF"]
+    },
+    {
+      "id": "avalia_sp",
+      "nome": "Avalia SP - Avaliação de Aprendizagem em Processo",
+      "estado": "São Paulo (Municipal - Cidade de SP)",
+      "orgao": "SME-SP",
+      "periodicidade": "3x por ano (diagnóstica, intermediária, final)",
+      "series_avaliadas": ["1º ao 9º Ano EF"],
+      "caracteristica": "Avaliação formativa e processual, não classificatória",
+      "uso_no_sistema": {
+        "modelo_avaliacao_continua": true,
+        "alinhamento_municipio_sp": true
+      }
+    },
+    {
+      "id": "seap_rj",
+      "nome": "SEAP - Sistema Estadual de Avaliação Participativa",
+      "estado": "Rio de Janeiro",
+      "orgao": "SEEDUC-RJ",
+      "periodicidade": "Anual"
+    },
+    {
+      "id": "seave_rs",
+      "nome": "SEAVE - Sistema de Avaliação da Educação Básica do Rio Grande do Sul",
+      "estado": "Rio Grande do Sul",
+      "orgao": "SEDUC-RS",
+      "periodicidade": "Bianual"
+    }
+  ],
+
+  "matriz_alinhamento_sistema": {
+    "descricao": "Como o sistema de histórias IA se alinha com cada avaliação",
+    "argumentos_venda_orgaos_publicos": [
+      {
+        "argumento": "Alinhamento direto com descritores do SAEB",
+        "detalhamento": "Cada história e cada questão é mapeada para os descritores D1-D21 do SAEB, permitindo que os alunos pratiquem exatamente as habilidades cobradas na Prova Brasil",
+        "evidencia_mensuravel": "Taxa de acerto por descritor antes vs. depois do uso do sistema"
+      },
+      {
+        "argumento": "Melhoria do IDEB",
+        "detalhamento": "O IDEB é composto por proficiência SAEB × fluxo. Ao melhorar a proficiência em LP, contribuímos diretamente para o IDEB da escola/município",
+        "evidencia_mensuravel": "Correlação entre uso do sistema e evolução do IDEB em escolas piloto"
+      },
+      {
+        "argumento": "Redução do déficit de leitura (PISA)",
+        "detalhamento": "50% dos estudantes brasileiros estão abaixo do nível básico no PISA. O sistema atua nos anos iniciais e finais para reverter esse quadro",
+        "evidencia_mensuravel": "Evolução na escala de proficiência e redução do percentual abaixo do básico"
+      },
+      {
+        "argumento": "Engajamento e frequência",
+        "detalhamento": "Histórias personalizadas e interativas aumentam o engajamento com a leitura, impactando positivamente a frequência escolar",
+        "evidencia_mensuravel": "Tempo de leitura por semana, taxa de conclusão de histórias, retorno espontâneo à plataforma"
+      },
+      {
+        "argumento": "Integração curricular com História e Geografia",
+        "detalhamento": "As histórias são contextualmente vinculadas ao conteúdo que o aluno está estudando em outras matérias, reforçando aprendizagem interdisciplinar",
+        "evidencia_mensuravel": "Desempenho em disciplinas correlatas nas avaliações estaduais"
+      }
+    ]
+  }
+}

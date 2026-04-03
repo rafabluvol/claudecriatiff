@@ -1,0 +1,449 @@
+{
+  "titulo": "Sistema de Métricas e Relatórios - Plataforma de Histórias IA",
+  "versao": "1.0",
+  "descricao": "Definição completa das métricas de aprendizado, estrutura de relatórios e indicadores para órgãos públicos",
+
+  "categorias_metricas": {
+    "engajamento": {
+      "descricao": "Métricas de uso e engajamento dos alunos com a plataforma",
+      "metricas": [
+        {
+          "id": "historias_lidas",
+          "nome": "Histórias Lidas",
+          "descricao": "Número total de histórias lidas até o final por aluno/turma/escola",
+          "calculo": "COUNT(historias WHERE status = 'concluida')",
+          "granularidade": ["aluno", "turma", "escola", "município", "estado"],
+          "periodo": ["diário", "semanal", "mensal", "bimestral", "anual"],
+          "meta_sugerida": "Mínimo 2 histórias por semana por aluno",
+          "benchmark": "Alunos que leem 8+ histórias/mês apresentam melhora de 2 descritores SAEB no bimestre"
+        },
+        {
+          "id": "tempo_leitura",
+          "nome": "Tempo de Leitura",
+          "descricao": "Tempo efetivo gasto lendo histórias (em minutos)",
+          "calculo": "SUM(tempo_sessao WHERE tipo = 'leitura')",
+          "granularidade": ["aluno", "turma", "escola"],
+          "meta_sugerida": "30 minutos por semana por aluno",
+          "alerta": "Menos de 10 minutos por semana indica baixo engajamento"
+        },
+        {
+          "id": "taxa_conclusao",
+          "nome": "Taxa de Conclusão de Histórias",
+          "descricao": "Percentual de histórias iniciadas que são finalizadas",
+          "calculo": "historias_concluidas / historias_iniciadas × 100",
+          "escala": "0-100%",
+          "metas": {
+            "excelente": ">80%",
+            "bom": "60-80%",
+            "atencao": "40-60%",
+            "critico": "<40%"
+          }
+        },
+        {
+          "id": "frequencia_acesso",
+          "nome": "Frequência de Acesso",
+          "descricao": "Número de dias na semana que o aluno acessa a plataforma",
+          "calculo": "COUNT DISTINCT(dias_com_acesso) / 5 dias_uteis × 100",
+          "meta_sugerida": "Mínimo 3 acessos por semana"
+        },
+        {
+          "id": "retorno_espontaneo",
+          "nome": "Retorno Espontâneo",
+          "descricao": "Acessos realizados fora do horário escolar (indicador de engajamento genuíno)",
+          "calculo": "COUNT(sessoes WHERE hora NOT IN horario_escolar)",
+          "interpretacao": "Alto retorno espontâneo indica engajamento real com a plataforma"
+        }
+      ]
+    },
+    "desempenho_aprendizado": {
+      "descricao": "Métricas de aprendizado e desempenho nas questões",
+      "metricas": [
+        {
+          "id": "taxa_acerto_geral",
+          "nome": "Taxa de Acerto Geral",
+          "descricao": "Percentual de questões respondidas corretamente",
+          "calculo": "questoes_corretas / questoes_respondidas × 100",
+          "escala": "0-100%",
+          "metas": {
+            "avancado": ">80%",
+            "adequado": "60-80%",
+            "basico": "40-60%",
+            "abaixo_basico": "<40%"
+          },
+          "alinhamento_saeb": "Equivalência aproximada com níveis da escala SAEB"
+        },
+        {
+          "id": "taxa_acerto_por_descritor",
+          "nome": "Taxa de Acerto por Descritor SAEB",
+          "descricao": "Percentual de acerto para cada um dos descritores D1-D21",
+          "calculo": "questoes_corretas_descritor_X / total_questoes_descritor_X × 100",
+          "granularidade": ["aluno", "turma", "escola"],
+          "uso": "Identifica descritores com déficit para direcionar histórias específicas",
+          "exemplo_relatorio": {
+            "D1_localizar_informacao": "78%",
+            "D3_inferir_implicita": "45%",
+            "D11_estrutura_narrativa": "52%",
+            "D16_figuras_linguagem": "38%",
+            "insight": "Alunos desta turma têm dificuldade em D3 e D16 - sistema deve gerar mais histórias com foco nestas habilidades"
+          }
+        },
+        {
+          "id": "evolucao_proficiencia",
+          "nome": "Evolução de Proficiência",
+          "descricao": "Variação na pontuação de proficiência ao longo do tempo",
+          "calculo": "pontuacao_atual - pontuacao_baseline",
+          "metrica_baseline": "Avaliação diagnóstica no início do uso da plataforma",
+          "escala": "Equivalente à escala SAEB (150-450)",
+          "visualizacao": "Gráfico de linha temporal por bimestre",
+          "uso_politica_publica": "Demonstrar crescimento de proficiência para secretarias de educação"
+        },
+        {
+          "id": "niveis_saeb_simulado",
+          "nome": "Nível Equivalente SAEB Simulado",
+          "descricao": "Estimativa do nível de proficiência que o aluno atingiria no SAEB real",
+          "calculo": "Modelo estatístico baseado na taxa de acerto ponderada por dificuldade das questões",
+          "saida": "Nível 1-8 equivalente à escala SAEB",
+          "alertas": {
+            "nivel_1_2": "Aluno em risco crítico - intervenção urgente necessária",
+            "nivel_3": "Abaixo do básico - precisa de suporte",
+            "nivel_4_5": "Na média nacional - continuar progresso",
+            "nivel_6_7": "Acima da média - potencial de destaque"
+          }
+        },
+        {
+          "id": "velocidade_aprendizado",
+          "nome": "Velocidade de Aprendizado por Descritor",
+          "descricao": "Taxa de melhoria por descritor ao longo do tempo",
+          "calculo": "(acerto_mes_atual - acerto_mes_anterior) / acerto_mes_anterior × 100",
+          "uso": "Identificar quais descritores o aluno está evoluindo mais rápido ou travado"
+        },
+        {
+          "id": "vocabulario_adquirido",
+          "nome": "Vocabulário Adquirido",
+          "descricao": "Palavras novas encontradas nas histórias que o aluno demonstrou compreender",
+          "calculo": "COUNT(palavras_corretas_em_questoes_vocabular)",
+          "uso": "Medir expansão de vocabulário - correlacionado com D2 do SAEB"
+        }
+      ]
+    },
+    "alinhamento_curricular": {
+      "descricao": "Métricas de cobertura e alinhamento com BNCC e currículo",
+      "metricas": [
+        {
+          "id": "cobertura_descritores",
+          "nome": "Cobertura de Descritores SAEB",
+          "descricao": "Percentual de descritores do SAEB praticados pelo aluno no período",
+          "calculo": "descritores_praticados / total_descritores_serie × 100",
+          "meta": "100% de cobertura dos descritores da série ao final do ano"
+        },
+        {
+          "id": "cobertura_habilidades_bncc",
+          "nome": "Cobertura de Habilidades BNCC",
+          "descricao": "Percentual de habilidades da BNCC de LP praticadas no período",
+          "calculo": "habilidades_bncc_praticadas / total_habilidades_serie × 100"
+        },
+        {
+          "id": "alinhamento_bimestral",
+          "nome": "Alinhamento Bimestral",
+          "descricao": "Grau de alinhamento das histórias consumidas com o conteúdo do bimestre",
+          "calculo": "historias_alinhadas_bimestre / total_historias × 100",
+          "meta": ">70% das histórias alinhadas ao conteúdo do bimestre atual"
+        }
+      ]
+    },
+    "impacto_escola": {
+      "descricao": "Métricas de impacto coletivo para relatórios para secretarias e governo",
+      "metricas": [
+        {
+          "id": "melhora_ideb_projetada",
+          "nome": "Melhora Projetada no IDEB",
+          "descricao": "Estimativa de impacto no IDEB da escola baseado na melhora de proficiência",
+          "calculo": "Modelo de correlação entre evolução na plataforma e histórico SAEB",
+          "uso_politica": "Principal argumento para contratos com secretarias de educação"
+        },
+        {
+          "id": "alunos_em_risco",
+          "nome": "Alunos em Risco de Alfabetização",
+          "descricao": "Número e percentual de alunos com desempenho crítico (abaixo do básico)",
+          "calculo": "COUNT(alunos WHERE nivel_equivalente_saeb < 3) / total_alunos × 100",
+          "alerta_automatico": true,
+          "notificacao": "Professor e coordenação pedagógica"
+        },
+        {
+          "id": "reducao_deficit_leitura",
+          "nome": "Redução do Déficit de Leitura",
+          "descricao": "Comparação entre alunos abaixo do básico no início vs. final do período",
+          "calculo": "(alunos_risco_inicio - alunos_risco_fim) / alunos_risco_inicio × 100",
+          "uso": "Demonstrar redução percentual de alunos em situação crítica"
+        },
+        {
+          "id": "engajamento_escola",
+          "nome": "Engajamento da Escola",
+          "descricao": "Score composto de engajamento da escola com a plataforma",
+          "componentes": [
+            "% de alunos ativos (acessou na última semana)",
+            "Média de histórias por aluno por semana",
+            "Taxa de conclusão média",
+            "% de professores configurando histórias por turma"
+          ],
+          "escala": "0-100 pontos",
+          "visualizacao": "Ranking de escolas por engajamento"
+        }
+      ]
+    }
+  },
+
+  "relatorios": {
+    "para_aluno": {
+      "nome": "Relatório do Aluno",
+      "frequencia": "Semanal e bimestral",
+      "conteudo": [
+        "Histórias lidas esta semana",
+        "Pontuação de leitura atual",
+        "Conquistas e badges",
+        "Palavras novas aprendidas",
+        "Próxima história recomendada",
+        "Evolução do nível de leitura (gráfico simples)"
+      ],
+      "formato": "Visual, gamificado, motivador",
+      "linguagem": "Simples, voltada para criança/adolescente"
+    },
+    "para_professor": {
+      "nome": "Relatório do Professor",
+      "frequencia": "Semanal e bimestral",
+      "conteudo": [
+        {
+          "secao": "Visão Geral da Turma",
+          "dados": [
+            "% alunos ativos na semana",
+            "Média de histórias lidas",
+            "Distribuição de níveis SAEB simulado na turma",
+            "Alunos que precisam de atenção (em risco)"
+          ]
+        },
+        {
+          "secao": "Desempenho por Descritor",
+          "dados": [
+            "Heatmap de acerto por descritor D1-D17 (5º) ou D1-D21 (9º)",
+            "Descritores com menor taxa de acerto (necessitam reforço)",
+            "Evolução mês a mês por descritor"
+          ]
+        },
+        {
+          "secao": "Destaque de Alunos",
+          "dados": [
+            "Top 5 alunos mais engajados",
+            "Alunos com maior crescimento",
+            "Alunos em situação de risco (para intervenção)"
+          ]
+        },
+        {
+          "secao": "Recomendações Pedagógicas",
+          "dados": [
+            "Histórias recomendadas para reforçar descritores com déficit",
+            "Sugestão de atividades em sala baseadas nas lacunas identificadas"
+          ]
+        }
+      ],
+      "formato": "Dashboard digital + PDF exportável",
+      "alertas_automaticos": [
+        "Aluno não acessa há 7+ dias",
+        "Turma com taxa de acerto < 40% em algum descritor",
+        "Aluno com regressão de desempenho"
+      ]
+    },
+    "para_gestor_escola": {
+      "nome": "Relatório do Gestor Escolar (Diretor/Coordenador)",
+      "frequencia": "Mensal e bimestral",
+      "conteudo": [
+        {
+          "secao": "Panorama da Escola",
+          "dados": [
+            "Total de alunos ativos",
+            "Média de engajamento por turma",
+            "Evolução da proficiência média da escola",
+            "Comparativo com período anterior"
+          ]
+        },
+        {
+          "secao": "Análise por Turma",
+          "dados": [
+            "Ranking de turmas por proficiência",
+            "Turmas com maior e menor engajamento",
+            "Professores mais ativos no sistema"
+          ]
+        },
+        {
+          "secao": "Projeção IDEB",
+          "dados": [
+            "Nível atual médio SAEB simulado",
+            "Projeção de evolução até o SAEB",
+            "Metas por turma para o próximo bimestre"
+          ]
+        },
+        {
+          "secao": "Alunos em Situação de Risco",
+          "dados": [
+            "Lista de alunos abaixo do básico",
+            "Evolução desses alunos no período",
+            "Sugestões de intervenção"
+          ]
+        }
+      ],
+      "formato": "Dashboard executivo + PDF exportável"
+    },
+    "para_secretaria_governo": {
+      "nome": "Relatório Executivo para Secretarias de Educação e Governo",
+      "frequencia": "Bimestral e anual",
+      "audiencia": "Secretários de Educação, coordenadores pedagógicos regionais, FNDE, MEC",
+      "conteudo": [
+        {
+          "secao": "Impacto Global do Programa",
+          "dados": [
+            "Total de alunos alcançados",
+            "Total de escolas participantes",
+            "Total de histórias lidas",
+            "Horas de leitura geradas"
+          ]
+        },
+        {
+          "secao": "Evolução de Proficiência",
+          "dados": [
+            "Variação média de proficiência (escala SAEB equivalente)",
+            "Gráfico de distribuição de níveis no início vs. fim",
+            "Redução % de alunos abaixo do básico",
+            "Crescimento % de alunos no nível adequado e avançado"
+          ]
+        },
+        {
+          "secao": "Alinhamento com Metas Governamentais",
+          "dados": [
+            "Relação com meta IDEB 2025/2027",
+            "Contribuição estimada para o IDEB",
+            "Alinhamento com Política Nacional de Alfabetização (PNA)",
+            "Contribuição para ODS 4 (Agenda 2030 - Educação de Qualidade)"
+          ]
+        },
+        {
+          "secao": "ROI Social e Econômico",
+          "dados": [
+            "Custo por aluno por mês vs. impacto educacional",
+            "Comparação com custo de reforço escolar presencial",
+            "Estimativa de impacto futuro em produtividade e renda"
+          ]
+        },
+        {
+          "secao": "Evidências Científicas",
+          "dados": [
+            "Correlação entre engajamento na plataforma e desempenho em avaliações externas",
+            "Análise estatística dos grupos de controle e intervenção",
+            "Comparação com outras intervenções educacionais similares"
+          ]
+        },
+        {
+          "secao": "Escolas de Sucesso (Casos de Uso)",
+          "dados": [
+            "3-5 casos de escolas com maior impacto",
+            "Detalhamento da jornada e resultados",
+            "Depoimentos de professores e gestores"
+          ]
+        }
+      ],
+      "formato": "PDF elegante + Apresentação PowerPoint + Dashboard online com acesso controlado",
+      "kpis_headline": [
+        "X% de redução de alunos abaixo do básico em LP",
+        "Crescimento médio de Y pontos na escala SAEB equivalente",
+        "Z% dos alunos leram mais de 30 min/semana",
+        "Escola Piloto X: aumento de 0.X no IDEB"
+      ]
+    }
+  },
+
+  "modelo_dados_banco": {
+    "descricao": "Estrutura de dados necessária para gerar todas as métricas acima",
+    "tabelas_principais": [
+      {
+        "nome": "alunos",
+        "campos": ["id", "nome", "escola_id", "turma_id", "ano_escolar", "created_at"],
+        "relacoes": ["escola", "turma", "sessoes", "respostas"]
+      },
+      {
+        "nome": "historias",
+        "campos": ["id", "titulo", "texto", "ano_escolar", "genero_textual", "bimestre", "campo_atuacao_bncc", "descritores_saeb[]", "habilidades_bncc[]", "nivel_complexidade", "extensao_palavras", "temas_historia[]", "temas_geografia[]", "created_at"],
+        "relacoes": ["questoes", "sessoes_leitura"]
+      },
+      {
+        "nome": "questoes",
+        "campos": ["id", "historia_id", "texto_questao", "alternativas[]", "resposta_correta", "descritor_saeb", "habilidade_bncc", "nivel_cognitivo", "tipo_questao"],
+        "relacoes": ["historia", "respostas"]
+      },
+      {
+        "nome": "sessoes_leitura",
+        "campos": ["id", "aluno_id", "historia_id", "iniciou_em", "finalizou_em", "tempo_leitura_minutos", "concluida", "fora_horario_escolar"],
+        "relacoes": ["aluno", "historia", "respostas"]
+      },
+      {
+        "nome": "respostas",
+        "campos": ["id", "aluno_id", "questao_id", "sessao_id", "alternativa_escolhida", "correta", "tempo_resposta_segundos", "descritor_saeb", "respondida_em"],
+        "relacoes": ["aluno", "questao", "sessao"]
+      },
+      {
+        "nome": "proficiencia_aluno",
+        "campos": ["id", "aluno_id", "data_avaliacao", "nivel_equivalente_saeb", "pontuacao_estimada", "descritores_acerto[]", "bimestre", "calculado_em"],
+        "relacoes": ["aluno"],
+        "calculo": "Recalculado a cada 20 questões respondidas"
+      },
+      {
+        "nome": "escolas",
+        "campos": ["id", "nome", "municipio", "estado", "codigo_inep", "rede", "ideb_atual", "ideb_meta"],
+        "relacoes": ["turmas", "alunos"]
+      },
+      {
+        "nome": "turmas",
+        "campos": ["id", "escola_id", "professor_id", "ano_escolar", "ano_letivo", "bimestre_atual", "nome"],
+        "relacoes": ["escola", "professor", "alunos"]
+      }
+    ]
+  },
+
+  "alertas_sistema": {
+    "descricao": "Sistema de alertas automáticos baseados nas métricas",
+    "alertas": [
+      {
+        "id": "aluno_sem_acesso",
+        "condicao": "aluno não acessa há 7+ dias",
+        "destinatario": "professor",
+        "prioridade": "media",
+        "mensagem": "O aluno {nome} não acessa a plataforma há {dias} dias. Verifique se há alguma dificuldade."
+      },
+      {
+        "id": "aluno_em_risco",
+        "condicao": "pontuação equivalente SAEB < nível 2 após 30+ questões",
+        "destinatario": "professor e coordenador",
+        "prioridade": "alta",
+        "mensagem": "Aluno {nome} apresenta desempenho crítico em leitura. Intervenção pedagógica recomendada."
+      },
+      {
+        "id": "turma_descritor_critico",
+        "condicao": "taxa de acerto da turma < 40% em algum descritor com 50+ respostas",
+        "destinatario": "professor",
+        "prioridade": "alta",
+        "mensagem": "A turma {turma} apresenta dificuldade no Descritor {D_X}: {nome_descritor}. O sistema já selecionou histórias de reforço."
+      },
+      {
+        "id": "escola_baixo_engajamento",
+        "condicao": "menos de 30% dos alunos ativos na última semana",
+        "destinatario": "gestor_escola e equipe_comercial",
+        "prioridade": "alta",
+        "mensagem": "A escola {escola} está com baixo engajamento. Ação de suporte recomendada."
+      },
+      {
+        "id": "evolucao_positiva",
+        "condicao": "aluno sobe nível SAEB equivalente",
+        "destinatario": "aluno e professor",
+        "prioridade": "baixa",
+        "mensagem": "Parabéns! {nome} avançou para o nível {nivel} de leitura! Continue assim!"
+      }
+    ]
+  }
+}

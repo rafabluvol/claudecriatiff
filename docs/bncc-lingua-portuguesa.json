@@ -1,0 +1,390 @@
+{
+  "titulo": "BNCC - Língua Portuguesa - Ensino Fundamental",
+  "fonte": "Base Nacional Comum Curricular - MEC 2018",
+  "versao": "1.0",
+  "componente": "Língua Portuguesa",
+  "eixos": [
+    "Oralidade",
+    "Leitura/Escuta",
+    "Produção de Textos",
+    "Análise Linguística/Semiótica"
+  ],
+  "campos_atuacao": [
+    {
+      "id": "vida_cotidiana",
+      "nome": "Campo da Vida Cotidiana",
+      "descricao": "Práticas comunicativas do cotidiano familiar e comunitário",
+      "anos": ["EF01", "EF02", "EF03"]
+    },
+    {
+      "id": "artistico_literario",
+      "nome": "Campo Artístico-Literário",
+      "descricao": "Práticas de leitura e produção de textos literários e artísticos",
+      "anos": ["EF01", "EF02", "EF03", "EF04", "EF05", "EF06", "EF07", "EF08", "EF09"]
+    },
+    {
+      "id": "praticas_estudo",
+      "nome": "Campo das Práticas de Estudo e Pesquisa",
+      "descricao": "Práticas vinculadas ao estudo e à pesquisa acadêmica",
+      "anos": ["EF04", "EF05", "EF06", "EF07", "EF08", "EF09"]
+    },
+    {
+      "id": "jornalistico_midiatico",
+      "nome": "Campo Jornalístico-Midiático",
+      "descricao": "Práticas relacionadas à produção e consumo de informação jornalística",
+      "anos": ["EF04", "EF05", "EF06", "EF07", "EF08", "EF09"]
+    },
+    {
+      "id": "atuacao_publica",
+      "nome": "Campo de Atuação na Vida Pública",
+      "descricao": "Práticas relacionadas à participação democrática e vida cívica",
+      "anos": ["EF06", "EF07", "EF08", "EF09"]
+    }
+  ],
+  "anos_escolares": {
+    "EF01": {
+      "ano": "1º Ano",
+      "ciclo": "Alfabetização",
+      "faixa_etaria": "6-7 anos",
+      "foco_principal": "Alfabetização e letramento inicial",
+      "competencias_leitura": [
+        {
+          "codigo": "EF01LP01",
+          "descricao": "Reconhecer que textos são lidos da esquerda para direita e de cima para baixo",
+          "eixo": "Leitura/Escuta",
+          "campo": "vida_cotidiana"
+        },
+        {
+          "codigo": "EF01LP25",
+          "descricao": "Ler e compreender, com a mediação do professor, textos literários (contos de fadas, fábulas, poemas) e não literários",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA",
+          "habilidades_historias": ["identificar personagens", "reconhecer sequencia narrativa", "relacionar texto com imagem"]
+        },
+        {
+          "codigo": "EF01LP26",
+          "descricao": "Relacionar elementos textuais e imagéticos em textos narrativos (histórias em quadrinhos, livros ilustrados)",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA"
+        }
+      ],
+      "generos_textuais": ["Conto de fadas", "Fábula", "Poema", "Cantiga", "Trava-língua", "Adivinha"],
+      "niveis_complexidade_historias": {
+        "vocabulario": "Simples, palavras do cotidiano",
+        "frases": "Curtas, até 8 palavras",
+        "paragrafos": "2-3 frases",
+        "extensao_texto": "50-150 palavras",
+        "elementos_narrativos": ["personagem principal", "lugar", "ação simples"]
+      }
+    },
+    "EF02": {
+      "ano": "2º Ano",
+      "ciclo": "Alfabetização",
+      "faixa_etaria": "7-8 anos",
+      "foco_principal": "Consolidação da alfabetização e fluência leitora",
+      "competencias_leitura": [
+        {
+          "codigo": "EF02LP25",
+          "descricao": "Ler e compreender, com autonomia crescente, textos literários de diferentes gêneros (contos, fábulas, poemas)",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA",
+          "habilidades_historias": ["identificar personagens", "localizar informações", "reconhecer sequencia de eventos"]
+        },
+        {
+          "codigo": "EF02LP26",
+          "descricao": "Apreciar poemas e outros textos versificados, observando rimas, sonoridades e jogo de palavras",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "MEDIA"
+        }
+      ],
+      "generos_textuais": ["Conto", "Fábula", "Poema", "Cantiga", "Parlenda", "História em quadrinhos"],
+      "niveis_complexidade_historias": {
+        "vocabulario": "Simples com algumas palavras novas",
+        "frases": "Curtas a médias, até 12 palavras",
+        "paragrafos": "3-4 frases",
+        "extensao_texto": "100-250 palavras",
+        "elementos_narrativos": ["personagens", "lugar", "problema simples", "resolução"]
+      }
+    },
+    "EF03": {
+      "ano": "3º Ano",
+      "ciclo": "Anos Iniciais",
+      "faixa_etaria": "8-9 anos",
+      "foco_principal": "Fluência leitora e compreensão textual",
+      "competencias_leitura": [
+        {
+          "codigo": "EF03LP15",
+          "descricao": "Ler e compreender, com fluência e autonomia, textos literários de diferentes gêneros",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA",
+          "habilidades_historias": ["localizar informação explícita", "inferir informação implícita", "identificar tema"]
+        },
+        {
+          "codigo": "EF03LP16",
+          "descricao": "Identificar, em narrativas, o problema que gera o conflito e sua resolução",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA"
+        },
+        {
+          "codigo": "EF03LP17",
+          "descricao": "Relacionar texto com ilustrações e outros recursos gráficos",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "MEDIA"
+        }
+      ],
+      "generos_textuais": ["Conto", "Fábula", "Lenda", "Mito", "Poema narrativo", "HQ"],
+      "niveis_complexidade_historias": {
+        "vocabulario": "Variado com contexto para inferência",
+        "frases": "Médias, até 15 palavras",
+        "paragrafos": "4-5 frases",
+        "extensao_texto": "200-400 palavras",
+        "elementos_narrativos": ["personagens múltiplos", "lugar e tempo", "conflito", "clímax", "resolução"]
+      }
+    },
+    "EF04": {
+      "ano": "4º Ano",
+      "ciclo": "Anos Iniciais",
+      "faixa_etaria": "9-10 anos",
+      "foco_principal": "Compreensão e interpretação textual",
+      "competencias_leitura": [
+        {
+          "codigo": "EF04LP15",
+          "descricao": "Identificar e inferir o tema e a finalidade de textos de diferentes gêneros e campos",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA"
+        },
+        {
+          "codigo": "EF04LP16",
+          "descricao": "Fazer inferências, a partir de pistas linguísticas e não linguísticas, de informações implícitas nos textos",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA",
+          "habilidades_historias": ["inferir sentido de palavras", "identificar causa e efeito", "identificar ponto de vista do narrador"]
+        },
+        {
+          "codigo": "EF04LP17",
+          "descricao": "Apreciar e ler poemas de forma expressiva e autônoma",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "MEDIA"
+        }
+      ],
+      "generos_textuais": ["Conto", "Crônica", "Lenda", "Mito", "Poema", "Notícia"],
+      "niveis_complexidade_historias": {
+        "vocabulario": "Rico com palavras específicas de áreas do conhecimento",
+        "frases": "Médias a complexas",
+        "paragrafos": "5-6 frases",
+        "extensao_texto": "300-600 palavras",
+        "elementos_narrativos": ["narrador em 1ª e 3ª pessoa", "descrição de personagens", "ambientação detalhada", "conflito e subconflitos"]
+      }
+    },
+    "EF05": {
+      "ano": "5º Ano",
+      "ciclo": "Anos Iniciais",
+      "faixa_etaria": "10-11 anos",
+      "foco_principal": "Interpretação crítica e múltiplos gêneros",
+      "avaliacao_saeb": true,
+      "competencias_leitura": [
+        {
+          "codigo": "EF35LP15",
+          "descricao": "Construir o sentido de histórias em quadrinhos e tirinhas, relacionando linguagem verbal e não verbal",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA"
+        },
+        {
+          "codigo": "EF35LP21",
+          "descricao": "Ler e compreender textos literários (conto, novela, poema) identificando tema, personagens, narrador, tempo, espaço",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA",
+          "habilidades_historias": ["identificar tema", "caracterizar personagens", "identificar narrador", "situar no tempo e espaço"]
+        },
+        {
+          "codigo": "EF35LP22",
+          "descricao": "Perceber e apreciar o caráter polissêmico das palavras em textos literários",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA"
+        }
+      ],
+      "generos_textuais": ["Conto", "Novela", "Poema", "Crônica", "Notícia", "Artigo de opinião"],
+      "niveis_complexidade_historias": {
+        "vocabulario": "Amplo, incluindo polissemia e linguagem figurada",
+        "frases": "Complexas com subordinação",
+        "paragrafos": "6-8 frases",
+        "extensao_texto": "400-800 palavras",
+        "elementos_narrativos": ["ponto de vista", "ironia", "metáfora", "múltiplos personagens com características psicológicas"]
+      }
+    },
+    "EF06": {
+      "ano": "6º Ano",
+      "ciclo": "Anos Finais",
+      "faixa_etaria": "11-12 anos",
+      "foco_principal": "Ampliação de repertório literário e análise crítica",
+      "competencias_leitura": [
+        {
+          "codigo": "EF67LP28",
+          "descricao": "Ler, de forma autônoma, textos de gêneros variados, com grau de complexidade crescente",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA"
+        },
+        {
+          "codigo": "EF67LP29",
+          "descricao": "Identificar, em textos literários, o tipo de narrador (onisciente, observador, personagem)",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA",
+          "habilidades_historias": ["identificar narrador", "analisar ponto de vista", "perceber ironia e sarcasmo"]
+        },
+        {
+          "codigo": "EF06LP16",
+          "descricao": "Identificar mecanismos de persuasão utilizados nos textos de opinião",
+          "eixo": "Leitura/Escuta",
+          "campo": "jornalistico_midiatico",
+          "relevancia_sistema": "MEDIA"
+        }
+      ],
+      "generos_textuais": ["Conto", "Crônica", "Romance (fragmento)", "Poema", "Fábula modernizada", "Conto de terror/fantasia"],
+      "niveis_complexidade_historias": {
+        "vocabulario": "Sofisticado com figuras de linguagem",
+        "frases": "Complexas com múltiplas orações",
+        "paragrafos": "Variados conforme gênero",
+        "extensao_texto": "600-1200 palavras",
+        "elementos_narrativos": ["narrador com ponto de vista definido", "personagens complexos", "conflito psicológico", "simbolismo básico"]
+      }
+    },
+    "EF07": {
+      "ano": "7º Ano",
+      "ciclo": "Anos Finais",
+      "faixa_etaria": "12-13 anos",
+      "foco_principal": "Literatura brasileira e análise textual",
+      "competencias_leitura": [
+        {
+          "codigo": "EF67LP30",
+          "descricao": "Identificar, em textos literários, elementos como humor, ironia, crítica social",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA"
+        },
+        {
+          "codigo": "EF67LP31",
+          "descricao": "Analisar os efeitos de sentido decorrentes do uso de figuras de linguagem (metáfora, metonímia, personificação)",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA"
+        }
+      ],
+      "generos_textuais": ["Conto brasileiro", "Crônica jornalística", "Poema modernista", "Romance juvenil", "Novela"],
+      "niveis_complexidade_historias": {
+        "vocabulario": "Literário com figuras de linguagem",
+        "frases": "Variadas em estrutura e tamanho",
+        "extensao_texto": "800-1500 palavras",
+        "elementos_narrativos": ["crítica social implícita", "humor e ironia", "personagens arquetípicos brasileiros"]
+      }
+    },
+    "EF08": {
+      "ano": "8º Ano",
+      "ciclo": "Anos Finais",
+      "faixa_etaria": "13-14 anos",
+      "foco_principal": "Literatura e intertextualidade",
+      "competencias_leitura": [
+        {
+          "codigo": "EF89LP33",
+          "descricao": "Ler, de forma autônoma, textos literários de diferentes gêneros, estabelecendo preferências e expandindo repertório",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA"
+        },
+        {
+          "codigo": "EF89LP34",
+          "descricao": "Analisar a forma composicional de textos pertencentes a gêneros literários",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA"
+        }
+      ],
+      "generos_textuais": ["Conto realista", "Romance (capítulos)", "Poema épico/lírico", "Crônica contemporânea"],
+      "niveis_complexidade_historias": {
+        "vocabulario": "Refinado com intertextualidade",
+        "extensao_texto": "1000-2000 palavras",
+        "elementos_narrativos": ["intertextualidade", "metalinguagem", "estrutura não linear", "múltiplos narradores"]
+      }
+    },
+    "EF09": {
+      "ano": "9º Ano",
+      "ciclo": "Anos Finais",
+      "faixa_etaria": "14-15 anos",
+      "foco_principal": "Leitura crítica e preparação para o Ensino Médio",
+      "avaliacao_saeb": true,
+      "competencias_leitura": [
+        {
+          "codigo": "EF89LP35",
+          "descricao": "Fazer apreciações e valorações estéticas, éticas, políticas e ideológicas das obras literárias",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA"
+        },
+        {
+          "codigo": "EF89LP36",
+          "descricao": "Analisar os efeitos de sentido que resultam do uso de recursos expressivos gráfico-visuais em textos",
+          "eixo": "Leitura/Escuta",
+          "campo": "artistico_literario",
+          "relevancia_sistema": "ALTA"
+        }
+      ],
+      "generos_textuais": ["Conto contemporâneo", "Romance", "Poesia concreta", "Crônica crítica", "Ensaio literário"],
+      "niveis_complexidade_historias": {
+        "vocabulario": "Complexo, acadêmico e literário",
+        "extensao_texto": "1200-2500 palavras",
+        "elementos_narrativos": ["análise ideológica", "contexto histórico-cultural", "relações intertextuais", "produção de sentido"]
+      }
+    }
+  },
+  "competencias_gerais_lp_para_historias": [
+    {
+      "numero": 1,
+      "titulo": "Compreensão Leitora",
+      "descricao": "Compreender textos lidos com autonomia crescente, identificando informações explícitas e implícitas",
+      "medida_no_sistema": true,
+      "tipo_questao": ["localizar informação", "inferir informação"]
+    },
+    {
+      "numero": 2,
+      "titulo": "Interpretação e Análise",
+      "descricao": "Interpretar e analisar textos literários identificando tema, narrador, personagens, tempo e espaço",
+      "medida_no_sistema": true,
+      "tipo_questao": ["identificar elementos narrativos", "analisar estrutura textual"]
+    },
+    {
+      "numero": 3,
+      "titulo": "Linguagem Figurada",
+      "descricao": "Reconhecer e interpretar figuras de linguagem, efeitos de sentido e recursos expressivos",
+      "medida_no_sistema": true,
+      "tipo_questao": ["identificar metáfora", "interpretar ironia", "reconhecer personificação"]
+    },
+    {
+      "numero": 4,
+      "titulo": "Contextualização",
+      "descricao": "Relacionar o texto com contextos sociais, históricos, geográficos e culturais",
+      "medida_no_sistema": true,
+      "tipo_questao": ["relacionar com história", "relacionar com geografia", "contextualizar culturalmente"]
+    },
+    {
+      "numero": 5,
+      "titulo": "Produção de Sentido",
+      "descricao": "Produzir sentidos a partir da leitura, relacionando com conhecimentos prévios e outras leituras",
+      "medida_no_sistema": true,
+      "tipo_questao": ["conectar com experiência pessoal", "relacionar com outras obras", "avaliar e criticar"]
+    }
+  ]
+}

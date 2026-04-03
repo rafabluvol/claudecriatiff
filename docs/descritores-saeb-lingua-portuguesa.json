@@ -1,0 +1,455 @@
+{
+  "titulo": "Descritores SAEB - Língua Portuguesa",
+  "fonte": "INEP - Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira",
+  "versao": "2023",
+  "descricao": "Matriz de Referência do SAEB para Língua Portuguesa. Cada descritor representa uma habilidade específica avaliada nas provas do SAEB/Prova Brasil.",
+  "topicos": {
+    "I": "Procedimentos de Leitura",
+    "II": "Implicações do Suporte, do Gênero e/ou do Enunciador na Compreensão do Texto",
+    "III": "Relação entre Textos",
+    "IV": "Coerência e Coesão no Processamento do Texto",
+    "V": "Relações entre Recursos Expressivos e Efeitos de Sentido",
+    "VI": "Variação Linguística"
+  },
+  "descritores_5o_ano": {
+    "serie": "5º Ano do Ensino Fundamental",
+    "avaliacao": "SAEB/Prova Brasil",
+    "descritores": [
+      {
+        "codigo": "D1",
+        "topico": "I",
+        "descricao": "Localizar informações explícitas em um texto",
+        "nivel_cognitivo": "Básico",
+        "tipo_questao": "Localização",
+        "exemplos_contexto_historia": [
+          "Onde a história se passa?",
+          "Qual é o nome do personagem principal?",
+          "O que aconteceu no começo da história?"
+        ],
+        "peso_avaliacao": "ALTO",
+        "frequencia_prova": "Muito frequente"
+      },
+      {
+        "codigo": "D2",
+        "topico": "I",
+        "descricao": "Inferir o sentido de uma palavra ou expressão",
+        "nivel_cognitivo": "Intermediário",
+        "tipo_questao": "Inferência vocabular",
+        "exemplos_contexto_historia": [
+          "No texto, a palavra 'ágil' significa...",
+          "A expressão 'coração apertado' indica que o personagem estava..."
+        ],
+        "peso_avaliacao": "ALTO",
+        "frequencia_prova": "Muito frequente"
+      },
+      {
+        "codigo": "D3",
+        "topico": "I",
+        "descricao": "Inferir informação implícita em um texto",
+        "nivel_cognitivo": "Intermediário",
+        "tipo_questao": "Inferência textual",
+        "exemplos_contexto_historia": [
+          "Por que o personagem ficou triste?",
+          "O que podemos concluir sobre o lugar onde a história acontece?"
+        ],
+        "peso_avaliacao": "ALTO",
+        "frequencia_prova": "Muito frequente"
+      },
+      {
+        "codigo": "D4",
+        "topico": "I",
+        "descricao": "Identificar o tema de um texto",
+        "nivel_cognitivo": "Intermediário",
+        "tipo_questao": "Identificação temática",
+        "exemplos_contexto_historia": [
+          "Qual é o assunto principal desta história?",
+          "O texto trata principalmente de..."
+        ],
+        "peso_avaliacao": "ALTO",
+        "frequencia_prova": "Frequente"
+      },
+      {
+        "codigo": "D5",
+        "topico": "I",
+        "descricao": "Distinguir um fato da opinião relativa a esse fato",
+        "nivel_cognitivo": "Avançado",
+        "tipo_questao": "Distinção fato/opinião",
+        "exemplos_contexto_historia": [
+          "Qual trecho do texto expressa a opinião de um personagem?",
+          "Qual afirmação é um fato e qual é uma opinião?"
+        ],
+        "peso_avaliacao": "MEDIO",
+        "frequencia_prova": "Frequente"
+      },
+      {
+        "codigo": "D6",
+        "topico": "II",
+        "descricao": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações",
+        "nivel_cognitivo": "Avançado",
+        "tipo_questao": "Efeito expressivo",
+        "exemplos_contexto_historia": [
+          "Por que o autor usou reticências nessa parte da história?",
+          "O que as aspas indicam nesse trecho?"
+        ],
+        "peso_avaliacao": "MEDIO",
+        "frequencia_prova": "Moderada"
+      },
+      {
+        "codigo": "D7",
+        "topico": "II",
+        "descricao": "Identificar o efeito de sentido decorrente da escolha de uma determinada palavra ou expressão",
+        "nivel_cognitivo": "Avançado",
+        "tipo_questao": "Efeito de palavra",
+        "exemplos_contexto_historia": [
+          "Por que o autor escolheu a palavra 'sussurrou' em vez de 'falou'?",
+          "Que efeito a expressão 'mar de tristeza' provoca?"
+        ],
+        "peso_avaliacao": "ALTO",
+        "frequencia_prova": "Frequente"
+      },
+      {
+        "codigo": "D8",
+        "topico": "II",
+        "descricao": "Identificar a finalidade do texto",
+        "nivel_cognitivo": "Intermediário",
+        "tipo_questao": "Finalidade textual",
+        "exemplos_contexto_historia": [
+          "Para que foi escrito este texto?",
+          "A principal intenção do autor é..."
+        ],
+        "peso_avaliacao": "MEDIO",
+        "frequencia_prova": "Moderada"
+      },
+      {
+        "codigo": "D9",
+        "topico": "III",
+        "descricao": "Comparar textos que tratam do mesmo tema, reconhecendo diferentes formas de abordá-lo",
+        "nivel_cognitivo": "Avançado",
+        "tipo_questao": "Relação entre textos",
+        "exemplos_contexto_historia": [
+          "Em que aspectos os dois textos se parecem?",
+          "Como cada texto aborda o tema da amizade de forma diferente?"
+        ],
+        "peso_avaliacao": "MEDIO",
+        "frequencia_prova": "Moderada"
+      },
+      {
+        "codigo": "D10",
+        "topico": "IV",
+        "descricao": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade do texto",
+        "nivel_cognitivo": "Intermediário",
+        "tipo_questao": "Coesão textual",
+        "exemplos_contexto_historia": [
+          "No segundo parágrafo, 'ele' se refere a qual personagem?",
+          "A palavra 'então' no texto indica..."
+        ],
+        "peso_avaliacao": "ALTO",
+        "frequencia_prova": "Muito frequente"
+      },
+      {
+        "codigo": "D11",
+        "topico": "IV",
+        "descricao": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa",
+        "nivel_cognitivo": "Intermediário",
+        "tipo_questao": "Estrutura narrativa",
+        "exemplos_contexto_historia": [
+          "Qual é o problema que o personagem principal precisa resolver?",
+          "Qual foi o momento de maior tensão na história?"
+        ],
+        "peso_avaliacao": "ALTO",
+        "frequencia_prova": "Muito frequente"
+      },
+      {
+        "codigo": "D12",
+        "topico": "IV",
+        "descricao": "Estabelecer relação causa/consequência entre partes e elementos do texto",
+        "nivel_cognitivo": "Intermediário",
+        "tipo_questao": "Causa e consequência",
+        "exemplos_contexto_historia": [
+          "O que causou a tristeza do personagem?",
+          "Como o personagem ficou por não ter seguido o conselho?"
+        ],
+        "peso_avaliacao": "ALTO",
+        "frequencia_prova": "Muito frequente"
+      },
+      {
+        "codigo": "D13",
+        "topico": "IV",
+        "descricao": "Identificar a tese de um texto argumentativo",
+        "nivel_cognitivo": "Avançado",
+        "tipo_questao": "Argumentação",
+        "exemplos_contexto_historia": [
+          "Qual é a ideia principal que o narrador defende?",
+          "O que o personagem argumenta para convencer os outros?"
+        ],
+        "peso_avaliacao": "MEDIO",
+        "frequencia_prova": "Moderada"
+      },
+      {
+        "codigo": "D14",
+        "topico": "IV",
+        "descricao": "Distinguir a informação principal das secundárias em um texto",
+        "nivel_cognitivo": "Intermediário",
+        "tipo_questao": "Hierarquia informacional",
+        "exemplos_contexto_historia": [
+          "Qual é a informação mais importante deste parágrafo?",
+          "Qual detalhe é secundário na história?"
+        ],
+        "peso_avaliacao": "ALTO",
+        "frequencia_prova": "Frequente"
+      },
+      {
+        "codigo": "D15",
+        "topico": "V",
+        "descricao": "Reconhecer diferentes formas de tratar uma informação na comparação de textos que tratam do mesmo tema",
+        "nivel_cognitivo": "Avançado",
+        "tipo_questao": "Análise comparativa",
+        "exemplos_contexto_historia": [
+          "Como a mesma lenda é contada de formas diferentes em cada versão?",
+          "Que perspectiva cada texto oferece sobre o mesmo acontecimento?"
+        ],
+        "peso_avaliacao": "MEDIO",
+        "frequencia_prova": "Moderada"
+      },
+      {
+        "codigo": "D16",
+        "topico": "V",
+        "descricao": "Reconhecer o efeito de sentido decorrente do uso de figuras de linguagem",
+        "nivel_cognitivo": "Avançado",
+        "tipo_questao": "Figuras de linguagem",
+        "exemplos_contexto_historia": [
+          "No trecho 'o sol sorria', o autor quis dizer que...",
+          "A comparação 'rápido como um raio' indica que o personagem era..."
+        ],
+        "peso_avaliacao": "ALTO",
+        "frequencia_prova": "Muito frequente"
+      },
+      {
+        "codigo": "D17",
+        "topico": "VI",
+        "descricao": "Reconhecer o efeito de sentido decorrente do uso de variantes linguísticas",
+        "nivel_cognitivo": "Avançado",
+        "tipo_questao": "Variação linguística",
+        "exemplos_contexto_historia": [
+          "O modo de falar do personagem indica que ele é...",
+          "Por que o personagem usa expressões regionais?"
+        ],
+        "peso_avaliacao": "MEDIO",
+        "frequencia_prova": "Moderada"
+      }
+    ]
+  },
+  "descritores_9o_ano": {
+    "serie": "9º Ano do Ensino Fundamental",
+    "avaliacao": "SAEB/Prova Brasil",
+    "descritores": [
+      {
+        "codigo": "D1",
+        "topico": "I",
+        "descricao": "Localizar informações explícitas em um texto",
+        "nivel_cognitivo": "Básico",
+        "tipo_questao": "Localização",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D2",
+        "topico": "I",
+        "descricao": "Inferir o sentido de uma palavra ou expressão",
+        "nivel_cognitivo": "Intermediário",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D3",
+        "topico": "I",
+        "descricao": "Inferir informação implícita em um texto",
+        "nivel_cognitivo": "Intermediário",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D4",
+        "topico": "I",
+        "descricao": "Identificar o tema de um texto",
+        "nivel_cognitivo": "Intermediário",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D5",
+        "topico": "I",
+        "descricao": "Distinguir um fato da opinião relativa a esse fato",
+        "nivel_cognitivo": "Avançado",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D6",
+        "topico": "I",
+        "descricao": "Identificar o efeito de sentido decorrente do uso de recursos gráficos em textos",
+        "nivel_cognitivo": "Avançado",
+        "peso_avaliacao": "MEDIO"
+      },
+      {
+        "codigo": "D7",
+        "topico": "II",
+        "descricao": "Identificar o efeito de sentido decorrente do uso de recursos gráficos e/ou notacionais",
+        "nivel_cognitivo": "Avançado",
+        "peso_avaliacao": "MEDIO"
+      },
+      {
+        "codigo": "D8",
+        "topico": "II",
+        "descricao": "Identificar a finalidade do texto para situar o suporte e o gênero",
+        "nivel_cognitivo": "Intermediário",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D9",
+        "topico": "II",
+        "descricao": "Reconhecer o gênero discursivo de um texto",
+        "nivel_cognitivo": "Intermediário",
+        "peso_avaliacao": "MEDIO"
+      },
+      {
+        "codigo": "D10",
+        "topico": "III",
+        "descricao": "Reconhecer discursos citados, as fontes de informação e a posição do enunciador",
+        "nivel_cognitivo": "Avançado",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D11",
+        "topico": "III",
+        "descricao": "Reconhecer relações entre textos estabelecidas por intertextualidade e interdiscursividade",
+        "nivel_cognitivo": "Avançado",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D12",
+        "topico": "IV",
+        "descricao": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições para continuidade",
+        "nivel_cognitivo": "Intermediário",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D13",
+        "topico": "IV",
+        "descricao": "Identificar o conflito gerador do enredo e os elementos da narrativa",
+        "nivel_cognitivo": "Intermediário",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D14",
+        "topico": "IV",
+        "descricao": "Estabelecer relação causa/consequência entre partes e elementos do texto",
+        "nivel_cognitivo": "Intermediário",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D15",
+        "topico": "IV",
+        "descricao": "Identificar a tese e os argumentos de um texto argumentativo",
+        "nivel_cognitivo": "Avançado",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D16",
+        "topico": "IV",
+        "descricao": "Distinguir a informação principal das secundárias em um texto",
+        "nivel_cognitivo": "Intermediário",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D17",
+        "topico": "V",
+        "descricao": "Identificar o efeito de sentido decorrente do uso de recursos coesivos em um texto",
+        "nivel_cognitivo": "Avançado",
+        "peso_avaliacao": "MEDIO"
+      },
+      {
+        "codigo": "D18",
+        "topico": "V",
+        "descricao": "Reconhecer o efeito de sentido decorrente do uso de figuras de linguagem",
+        "nivel_cognitivo": "Avançado",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D19",
+        "topico": "V",
+        "descricao": "Identificar o efeito de sentido que a seleção lexical produz no texto",
+        "nivel_cognitivo": "Avançado",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D20",
+        "topico": "V",
+        "descricao": "Identificar efeitos de ironia ou humor em textos variados",
+        "nivel_cognitivo": "Avançado",
+        "peso_avaliacao": "ALTO"
+      },
+      {
+        "codigo": "D21",
+        "topico": "VI",
+        "descricao": "Reconhecer o efeito de sentido decorrente do uso de variantes linguísticas",
+        "nivel_cognitivo": "Avançado",
+        "peso_avaliacao": "MEDIO"
+      }
+    ]
+  },
+  "escala_proficiencia_saeb": {
+    "descricao": "Escala de proficiência do SAEB para Língua Portuguesa (INEP)",
+    "niveis": [
+      {
+        "nivel": 0,
+        "faixa": "Abaixo de 125",
+        "descricao_5ano": "Insuficiente - Não desenvolveu habilidades básicas de leitura",
+        "descricao_9ano": "Insuficiente - Não desenvolveu habilidades básicas de leitura"
+      },
+      {
+        "nivel": 1,
+        "faixa": "125-150",
+        "descricao_5ano": "Localiza informação muito explícita em textos muito curtos",
+        "descricao_9ano": "Lê com dificuldade, localizando apenas informações muito explícitas"
+      },
+      {
+        "nivel": 2,
+        "faixa": "150-175",
+        "descricao_5ano": "Localiza informação explícita em textos curtos de gêneros simples",
+        "descricao_9ano": "Localiza informação explícita em textos de gêneros variados"
+      },
+      {
+        "nivel": 3,
+        "faixa": "175-200",
+        "descricao_5ano": "Localiza informação explícita e infere informações simples em textos narrativos",
+        "descricao_9ano": "Infere informações em textos narrativos e identifica tema"
+      },
+      {
+        "nivel": 4,
+        "faixa": "200-225",
+        "descricao_5ano": "Infere informações em textos narrativos e identifica tema",
+        "descricao_9ano": "Interpreta linguagem figurada e identifica efeitos de sentido"
+      },
+      {
+        "nivel": 5,
+        "faixa": "225-250",
+        "descricao_5ano": "Interpreta textos com linguagem figurada e identifica relações de causa/efeito",
+        "descricao_9ano": "Analisa argumentação e distingue fato de opinião em textos complexos"
+      },
+      {
+        "nivel": 6,
+        "faixa": "250-275",
+        "descricao_5ano": "Avançado - Interpreta textos com ironia e identifica efeitos de variação linguística",
+        "descricao_9ano": "Reconhece intertextualidade e analisa recursos expressivos"
+      },
+      {
+        "nivel": 7,
+        "faixa": "275-300",
+        "descricao_5ano": "Avançado pleno",
+        "descricao_9ano": "Avançado - Analisa criticamente textos complexos e reconhece posicionamento ideológico"
+      },
+      {
+        "nivel": 8,
+        "faixa": "Acima de 300",
+        "descricao_5ano": "N/A para 5o ano",
+        "descricao_9ano": "Avançado pleno - Domínio completo das habilidades de leitura e interpretação"
+      }
+    ]
+  }
+}

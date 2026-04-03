@@ -1,0 +1,403 @@
+{
+  "titulo": "Grade Curricular Integrada - Língua Portuguesa + História + Geografia",
+  "descricao": "Mapeamento por ano escolar e bimestre dos conteúdos de LP, História e Geografia para vincular a criação das histórias IA ao contexto curricular do aluno",
+  "versao": "1.0",
+  "fonte": "BNCC + Materiais de referência curricular estaduais",
+
+  "estrutura_ano_letivo": {
+    "bimestres": 4,
+    "semanas_por_bimestre": "~10 semanas",
+    "aulas_lp_por_semana": "5 aulas de 50 min",
+    "aulas_historia_por_semana": "2 aulas de 50 min",
+    "aulas_geografia_por_semana": "2 aulas de 50 min"
+  },
+
+  "anos_escolares": {
+    "EF03": {
+      "ano": "3º Ano",
+      "bimestres": [
+        {
+          "numero": 1,
+          "periodo": "Fevereiro-Abril",
+          "lingua_portuguesa": {
+            "conteudos": ["Texto narrativo - conto", "Identificação de personagens", "Sequência de fatos", "Paragrafação"],
+            "habilidades_bncc": ["EF03LP15", "EF03LP16"],
+            "generos": ["Conto", "Fábula"]
+          },
+          "historia": {
+            "conteudos": ["A vida em família e na comunidade", "Histórias de vida e memória", "O que é história?"],
+            "habilidades_bncc": ["EF03HI01", "EF03HI02"]
+          },
+          "geografia": {
+            "conteudos": ["O lugar onde vivemos", "Paisagem natural e cultural", "Campo e cidade"],
+            "habilidades_bncc": ["EF03GE01", "EF03GE02"]
+          },
+          "temas_historias_sugeridos": [
+            "Uma criança que descobre a história da sua família e do lugar onde mora",
+            "Aventura no bairro - conhecendo a comunidade",
+            "Memórias da vovó - histórias do passado da família"
+          ],
+          "vinculos_interdisciplinares": "Histórias sobre família e comunidade reforçam LP (narrativa pessoal) e se conectam com o tema de família em História"
+        },
+        {
+          "numero": 2,
+          "periodo": "Maio-Julho",
+          "lingua_portuguesa": {
+            "conteudos": ["Textos informativos", "Leitura de imagens", "Causa e consequência", "Inferência simples"],
+            "habilidades_bncc": ["EF03LP17"],
+            "generos": ["Texto informativo", "Notícia infantil", "Curiosidades"]
+          },
+          "historia": {
+            "conteudos": ["Grupos étnicos que formaram o Brasil", "Indígenas", "Africanos", "Europeus"],
+            "habilidades_bncc": ["EF03HI05", "EF03HI06"]
+          },
+          "geografia": {
+            "conteudos": ["Brasil - estados e regiões", "Clima no Brasil", "Biomas brasileiros"],
+            "habilidades_bncc": ["EF03GE07", "EF03GE08"]
+          },
+          "temas_historias_sugeridos": [
+            "Uma aventura na Amazônia com um menino indígena",
+            "A viagem de uma família pelo Brasil descobrindo diferentes biomas",
+            "Lendas indígenas brasileiras (Curupira, Iara, Boto Cor de Rosa)"
+          ],
+          "vinculos_interdisciplinares": "Lendas e mitos indígenas desenvolvem LP (narrativa) e conectam com formação étnica do Brasil (História) e biomas (Geografia)"
+        },
+        {
+          "numero": 3,
+          "periodo": "Agosto-Setembro",
+          "lingua_portuguesa": {
+            "conteudos": ["Poema e características", "Rima e ritmo", "Interpretação de metáforas simples", "Recontar histórias"],
+            "habilidades_bncc": ["EF35LP15"],
+            "generos": ["Poema", "Cantiga", "Parlenda"]
+          },
+          "historia": {
+            "conteudos": ["Escravidão no Brasil", "Quilombos", "Cultura afro-brasileira"],
+            "habilidades_bncc": ["EF03HI07", "EF03HI08"]
+          },
+          "geografia": {
+            "conteudos": ["Trabalho e moradia", "Desigualdade social", "Meio ambiente urbano"],
+            "habilidades_bncc": ["EF03GE09"]
+          },
+          "temas_historias_sugeridos": [
+            "Zumbi dos Palmares - uma história de resistência (adaptada para criança)",
+            "Aventuras de uma criança em um quilombo moderno",
+            "O mundo das cores - celebração da diversidade cultural"
+          ],
+          "vinculos_interdisciplinares": "Histórias sobre cultura afro-brasileira desenvolvem LP (narrativa com valores) e conectam com conteúdo de história da África e quilombos"
+        },
+        {
+          "numero": 4,
+          "periodo": "Outubro-Dezembro",
+          "lingua_portuguesa": {
+            "conteudos": ["Texto descritivo", "Características de personagens e lugares", "Paragrafação e organização", "Revisão do ano"],
+            "habilidades_bncc": ["EF03LP15", "EF03LP16"],
+            "generos": ["Conto fantástico", "Lenda", "Mito"]
+          },
+          "historia": {
+            "conteudos": ["Festas e tradições brasileiras", "Cultura popular", "Folclore"],
+            "habilidades_bncc": ["EF03HI09"]
+          },
+          "geografia": {
+            "conteudos": ["Diferentes formas de viver no Brasil", "Populações e territórios", "Diversidade regional"],
+            "habilidades_bncc": ["EF03GE10"]
+          },
+          "temas_historias_sugeridos": [
+            "A festa junina mais animada do Brasil",
+            "Um dia de folclore - encontro com os personagens do folclore brasileiro",
+            "A criança e o Saci Pererê numa aventura pelo Brasil"
+          ],
+          "vinculos_interdisciplinares": "Folclore e festas conectam LP (narrativa com personagens do folclore) com tradições culturais (História) e diversidade regional (Geografia)"
+        }
+      ]
+    },
+    "EF04": {
+      "ano": "4º Ano",
+      "bimestres": [
+        {
+          "numero": 1,
+          "periodo": "Fevereiro-Abril",
+          "lingua_portuguesa": {
+            "conteudos": ["Texto narrativo - conto de aventura", "Ponto de vista do narrador", "Vocabulário contextual"],
+            "generos": ["Conto de aventura", "Fábula com moral"]
+          },
+          "historia": {
+            "conteudos": ["Povos do Oriente Antigo", "Egito Antigo", "Mesopotâmia", "Civilizações fluviais"]
+          },
+          "geografia": {
+            "conteudos": ["África - continente", "Relevo e hidrografia", "Populações da África"]
+          },
+          "temas_historias_sugeridos": [
+            "Uma criança arqueóloga descobre uma múmia no Egito Antigo",
+            "Viagem no tempo - um dia na corte do faraó",
+            "O rio Nilo e seus mistérios - aventura geográfica"
+          ],
+          "vinculos_interdisciplinares": "Histórias sobre Egito Antigo desenvolvem LP (narrativa histórica) e se alinham com conteúdo de civilizações antigas (História) e África (Geografia)"
+        },
+        {
+          "numero": 2,
+          "periodo": "Maio-Julho",
+          "lingua_portuguesa": {
+            "conteudos": ["Inferência e informação implícita", "Tema e ideia principal", "Gêneros informativos"],
+            "generos": ["Notícia", "Artigo informativo", "Entrevista"]
+          },
+          "historia": {
+            "conteudos": ["Grécia Antiga", "Roma Antiga", "Democracia", "Cidadania"]
+          },
+          "geografia": {
+            "conteudos": ["Europa - continente", "Diversidade europeia", "Clima europeu"]
+          },
+          "temas_historias_sugeridos": [
+            "Os Jogos Olímpicos na Grécia Antiga - um atleta de 12 anos",
+            "Uma criança em Roma - um dia no Coliseu",
+            "Mitologia grega adaptada: Hércules vai à escola"
+          ],
+          "vinculos_interdisciplinares": "Histórias sobre Grécia e Roma desenvolvem LP (texto narrativo-histórico) e alinhamento com História Antiga e Geografia da Europa"
+        },
+        {
+          "numero": 3,
+          "periodo": "Agosto-Setembro",
+          "lingua_portuguesa": {
+            "conteudos": ["Crônica e humor", "Texto dramático", "Causa e efeito", "Figuras de linguagem básicas"],
+            "generos": ["Crônica", "Teatro", "Fábula"]
+          },
+          "historia": {
+            "conteudos": ["Idade Média", "Feudalismo", "Castelos e cavaleiros", "Igreja Medieval"]
+          },
+          "geografia": {
+            "conteudos": ["Ásia - continente", "China e Japão", "Rota da Seda"]
+          },
+          "temas_historias_sugeridos": [
+            "Um escudeiro medieval em busca de sua missão",
+            "A princesa que não queria ser salva - conto medieval feminista",
+            "Marco Polo criança - aventura pela Rota da Seda"
+          ],
+          "vinculos_interdisciplinares": "Histórias medievais desenvolvem LP (narrativa de aventura e fantasia) e conectam com Idade Média (História) e Ásia (Geografia)"
+        },
+        {
+          "numero": 4,
+          "periodo": "Outubro-Dezembro",
+          "lingua_portuguesa": {
+            "conteudos": ["Texto descritivo-narrativo", "Conto fantástico", "Interpretação completa"],
+            "generos": ["Conto fantástico", "Lenda universal", "Poema épico infantil"]
+          },
+          "historia": {
+            "conteudos": ["Grandes Navegações", "Chegada dos europeus às Américas", "Povos pré-colombianos"]
+          },
+          "geografia": {
+            "conteudos": ["Américas - continente", "Diversidade das Américas", "Pré-colombianos e territórios"]
+          },
+          "temas_historias_sugeridos": [
+            "Uma criança asteca e a chegada dos espanhóis",
+            "Pedro Álvares Cabral - uma aventura pelo Atlântico",
+            "O encontro dos mundos - uma criança europeia e uma indígena"
+          ]
+        }
+      ]
+    },
+    "EF05": {
+      "ano": "5º Ano",
+      "nota": "Ano de aplicação do SAEB - stories devem ter foco intenso nos descritores D1-D17",
+      "bimestres": [
+        {
+          "numero": 1,
+          "periodo": "Fevereiro-Abril",
+          "lingua_portuguesa": {
+            "conteudos": ["Texto narrativo completo - todos os elementos", "Narrador em 1ª e 3ª pessoa", "Caracterização de personagens"],
+            "generos": ["Conto", "Novela curta", "Lenda brasileira"],
+            "descritores_saeb_foco": ["D1", "D3", "D11"]
+          },
+          "historia": {
+            "conteudos": ["Brasil Colonial", "Ciclo do Pau-Brasil e Açúcar", "Capitanias Hereditárias"]
+          },
+          "geografia": {
+            "conteudos": ["Formação do território brasileiro", "Diversidade cultural regional", "Nordeste brasileiro"]
+          },
+          "temas_historias_sugeridos": [
+            "Uma criança na época das capitanias - nordeste colonial",
+            "O menino e o engenho de açúcar - vida no Brasil colonial",
+            "Lendas do Nordeste - Lampião e Maria Bonita (versão infantil)"
+          ]
+        },
+        {
+          "numero": 2,
+          "periodo": "Maio-Julho",
+          "lingua_portuguesa": {
+            "conteudos": ["Texto informativo e argumentativo básico", "Distinguir fato de opinião", "Inferência avançada"],
+            "generos": ["Notícia", "Artigo de opinião infantil", "Debate"],
+            "descritores_saeb_foco": ["D4", "D5", "D14"]
+          },
+          "historia": {
+            "conteudos": ["Brasil Império", "Independência do Brasil", "Dom Pedro I e II"]
+          },
+          "geografia": {
+            "conteudos": ["Sudeste brasileiro", "Industrialização", "Populações urbanas"]
+          },
+          "temas_historias_sugeridos": [
+            "Uma criança na proclamação da independência do Brasil",
+            "O grito do Ipiranga - o que ninguém contou",
+            "São Paulo em 1822 - aventura histórica"
+          ]
+        },
+        {
+          "numero": 3,
+          "periodo": "Agosto-Setembro",
+          "lingua_portuguesa": {
+            "conteudos": ["Figuras de linguagem - metáfora, comparação, personificação", "Efeitos de sentido", "Polissemia"],
+            "generos": ["Poema narrativo", "Crônica humorística", "Conto com linguagem figurada"],
+            "descritores_saeb_foco": ["D2", "D7", "D16"]
+          },
+          "historia": {
+            "conteudos": ["República no Brasil", "Era Vargas", "Movimentos sociais do séc. XX"]
+          },
+          "geografia": {
+            "conteudos": ["Sul brasileiro", "Imigração europeia no Sul", "Produção agrícola"]
+          },
+          "temas_historias_sugeridos": [
+            "Uma família de imigrantes italianos no Sul do Brasil",
+            "A criança operária em 1930 - (versão educativa)",
+            "O trem da história - viagem pelo Brasil republicano"
+          ]
+        },
+        {
+          "numero": 4,
+          "periodo": "Outubro-Dezembro",
+          "nota": "Preparação intensa para o SAEB",
+          "lingua_portuguesa": {
+            "conteudos": ["Revisão de todos os descritores SAEB", "Simulados", "Estratégias de leitura"],
+            "generos": ["Múltiplos gêneros - revisão", "Texto multimodal"],
+            "descritores_saeb_foco": ["D1", "D2", "D3", "D4", "D5", "D7", "D10", "D11", "D12", "D16"]
+          },
+          "historia": {
+            "conteudos": ["Brasil contemporâneo", "Redemocratização", "Constituição de 1988"]
+          },
+          "geografia": {
+            "conteudos": ["Norte e Centro-Oeste", "Amazônia", "Cerrado", "Pantanal"]
+          },
+          "temas_historias_sugeridos": [
+            "Uma criança amazônica protetora da floresta",
+            "A constituição que protegeu os direitos das crianças",
+            "Aventura no Pantanal - biodiversidade e sustentabilidade"
+          ]
+        }
+      ]
+    },
+    "EF09": {
+      "ano": "9º Ano",
+      "nota": "Ano de aplicação do SAEB - foco nos descritores D1-D21 do 9º ano",
+      "bimestres": [
+        {
+          "numero": 1,
+          "periodo": "Fevereiro-Abril",
+          "lingua_portuguesa": {
+            "conteudos": ["Literatura brasileira - Realismo e Naturalismo", "Machado de Assis adaptado", "Análise crítica de narrativas"],
+            "generos": ["Conto realista", "Crônica social"],
+            "descritores_saeb_foco": ["D1", "D3", "D5", "D13"]
+          },
+          "historia": {
+            "conteudos": ["Primeira Guerra Mundial", "Crise de 1929", "Ascensão do fascismo e nazismo"]
+          },
+          "geografia": {
+            "conteudos": ["Geopolítica mundial", "Conflitos geopolíticos", "Organizações internacionais"]
+          },
+          "temas_historias_sugeridos": [
+            "Um adolescente alemão na véspera da Segunda Guerra - dilemas morais",
+            "Cartas da trincheira - 1ª Guerra Mundial",
+            "A menina que salvou livros - resistência ao nazismo"
+          ]
+        },
+        {
+          "numero": 2,
+          "periodo": "Maio-Julho",
+          "lingua_portuguesa": {
+            "conteudos": ["Intertextualidade", "Discurso direto e indireto", "Análise do narrador e foco narrativo"],
+            "generos": ["Romance (fragmento)", "Conto contemporâneo"],
+            "descritores_saeb_foco": ["D10", "D11", "D12", "D18"]
+          },
+          "historia": {
+            "conteudos": ["Segunda Guerra Mundial", "Holocausto", "ONU e direitos humanos"]
+          },
+          "geografia": {
+            "conteudos": ["Mundo pós-guerra", "Guerra Fria", "Geopolítica atual"]
+          },
+          "temas_historias_sugeridos": [
+            "Diário de um jovem refugiado (contemporâneo, conectado a guerras atuais)",
+            "O que o silêncio esconde - história sobre direitos humanos",
+            "Dois mundos - histórias de jovens de países em conflito"
+          ]
+        },
+        {
+          "numero": 3,
+          "periodo": "Agosto-Setembro",
+          "lingua_portuguesa": {
+            "conteudos": ["Texto argumentativo complexo", "Ironia e crítica social", "Efeitos de linguagem"],
+            "generos": ["Crônica crítica", "Conto de ficção científica"],
+            "descritores_saeb_foco": ["D15", "D19", "D20", "D21"]
+          },
+          "historia": {
+            "conteudos": ["Ditadura militar no Brasil", "Abertura política", "Redemocratização"]
+          },
+          "geografia": {
+            "conteudos": ["Desigualdades socioespaciais no Brasil", "Urbanização", "Problemas ambientais urbanos"]
+          },
+          "temas_historias_sugeridos": [
+            "O jornalista jovem - história sobre censura e liberdade de expressão",
+            "A cidade invisível - conto sobre desigualdade urbana",
+            "2050 - um mundo com as mudanças climáticas"
+          ]
+        },
+        {
+          "numero": 4,
+          "periodo": "Outubro-Dezembro",
+          "nota": "Preparação intensa para o SAEB",
+          "lingua_portuguesa": {
+            "conteudos": ["Revisão total dos descritores", "Simulados", "Análise literária completa"],
+            "descritores_saeb_foco": ["D1", "D3", "D5", "D8", "D10", "D11", "D13", "D15", "D18", "D20"]
+          },
+          "historia": {
+            "conteudos": ["Brasil na atualidade", "Desafios contemporâneos", "Agenda 2030"]
+          },
+          "geografia": {
+            "conteudos": ["Globalização", "Desenvolvimento sustentável", "Geopolítica do séc. XXI"]
+          },
+          "temas_historias_sugeridos": [
+            "A geração que salvou o planeta - ficção científica otimista",
+            "Jovens ativistas que mudaram o Brasil",
+            "A rede - como jovens conectados transformam o mundo"
+          ]
+        }
+      ]
+    }
+  },
+
+  "logica_geracao_historias_ia": {
+    "descricao": "Parâmetros que a IA deve receber para gerar histórias alinhadas ao currículo",
+    "parametros_entrada": {
+      "ano_escolar": "EF01 a EF09",
+      "bimestre_atual": "1 a 4",
+      "descritores_saeb_alvo": ["D1", "D3", "D11"],
+      "conteudo_historia_atual": "Povos indígenas do Brasil",
+      "conteudo_geografia_atual": "Biomas brasileiros",
+      "nivel_proficiencia_aluno": "basico|adequado|avancado",
+      "genero_textual": "conto|fabula|poema|cronica",
+      "tema_preferido_aluno": "aventura|mistério|fantasia|humor",
+      "extensao_desejada": "curta|media|longa"
+    },
+    "parametros_saida": {
+      "historia_texto": "Texto da história gerada",
+      "titulo": "Título da história",
+      "descritores_cobertos": ["D1", "D3"],
+      "habilidades_bncc": ["EF05LP01"],
+      "nivel_complexidade": "basico|intermediario|avancado",
+      "vocabulario_novo": ["palavra1", "palavra2"],
+      "questoes_geradas": [
+        {
+          "questao": "Texto da pergunta",
+          "alternativas": ["A", "B", "C", "D"],
+          "resposta_correta": "A",
+          "descritor_saeb": "D1",
+          "nivel_cognitivo": "Básico"
+        }
+      ]
+    }
+  }
+}
